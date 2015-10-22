@@ -2,16 +2,12 @@
 ## copyright ©CNRS MOM/TRD FRANTIQ
 OpenTheso est distribué sous licence [CeCILL_C](http://www.cecill.info/licences.fr.html), Licence libre de droit français compatible avec la licence [GNU GPL](http://www.gnu.org/copyleft/gpl.html)
 
-C'est un gestionnaire de thesaurus multilingue, développé par la plateforme Technologique [TRD](http://www.mom.fr/plateformes-technologiques/tetes-de-reseaux-documentaires) (Têtes des Réseaux Documentaires) située à la MOM en partenariat avec le [GDS-FRANTIQ](http://www.frantiq.fr/)
-
-Le développement de la version 3 a bénéficié d’une participation financière du Consortium [MASA](http://masa.hypotheses.org/) (Mémoire des archéologues et des Sites Archéologiques) de la TGIR Corpus,
-ce financement a permis de reprendre l’ancienne version d’OpenTheso et de produire une version FullWeb qui respecte la nouvelle norme des thésaurus internationale.
 
 Chef de Projet : **Miled Rousset**
 
 Développement : **Carole Bonfré et Miled Rousset**
 
-Partenariat, test et expertise : **Les équipes du réseau Frantiq**
+Partenariat, tests et expertise : **Les équipes du réseau Frantiq**
 
 Le développement a été réalisé avec les technologies suivantes :
 
