@@ -1,0 +1,1 @@
+Voici le guide de l'utilisateur, il n'est pas encore complet, mais il permet de bien démarrer.
