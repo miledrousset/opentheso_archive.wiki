@@ -3,9 +3,7 @@
 OpenTheso est distribué sous licence [CeCILL_C](http://www.cecill.info/licences.fr.html), Licence libre de droit français compatible avec la licence [GNU GPL](http://www.gnu.org/copyleft/gpl.html)
 
 
-Chef de Projet : **Miled Rousset**
-
-Développement : **Miled Rousset**
+Concepteur, développeur et chef de Projet : **Miled Rousset**
 
 Contributeurs : **Carole Bonfré, Antonio Perez, Quincy Mbape Eyoke**     
 
