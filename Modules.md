@@ -5,4 +5,4 @@ Dans l'exemple ci dessous, le module est connecté aux PACTOLS de Frantiq sur 2 
 - PACTOLS: Sujets
 C'est à vous de le modifier et ajuster les paramètres pour le faire fonctionner avec vos thésaurus.
 Si vous avez besoin d'aide, n'hésitez pas à me contacter.
-Lien pour télécharger le module [ValueSuggest v1.2 avec PACTOLS](https://github.com/miledrousset/opentheso/blob/master/src/main/resources/modules/ValueSuggest_avec%20Pactols_OK.zip) : (adapté pour Opentheso)
+Lien pour télécharger le module [ValueSuggest v1.2 avec PACTOLS](https://github.com/miledrousset/opentheso/blob/master/src/main/resources/modules/ValueSuggest.zip) : (adapté pour Opentheso)
