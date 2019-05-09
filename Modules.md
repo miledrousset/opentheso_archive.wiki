@@ -7,3 +7,5 @@ Dans l'exemple ci dessous, le module est connecté aux PACTOLS de Frantiq sur 2 
 C'est à vous de le modifier puis ajuster les paramètres pour le faire fonctionner avec vos thésaurus.
 Si vous avez besoin d'aide, n'hésitez pas à me contacter.
 Lien pour télécharger le module [ValueSuggest v1.2 avec PACTOLS](https://github.com/miledrousset/opentheso/blob/master/src/main/resources/modules/ValueSuggest.zip) : (adapté pour Opentheso)
+
+Voici la documentation pour expliquer comment faire pour l'utiliser pour vos propres thésaurus gérés dans Opentheso [Aide_Module_valueSuggest_Opentheso](https://github.com/miledrousset/opentheso/blob/master/src/main/resources/modules/aide%20module%20Omeka-S.pdf)
