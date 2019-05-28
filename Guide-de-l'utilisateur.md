@@ -6,5 +6,5 @@ Aide pour les nouvelles fonctionnalités (alignement automatique, installation a
 (https://github.com/miledrousset/opentheso/blob/master/src/main/resources/install/alignement-gps-install.pdf)
 
 !!! Nouveau !!!
-Aide pour le nouvelle version des Webservices
+Aide pour le nouvelle version des Webservices REST
 (https://github.com/miledrousset/opentheso/blob/master/src/main/resources/install/webservices.pdf)
