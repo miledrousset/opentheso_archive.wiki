@@ -5,3 +5,5 @@ Aide en vidéo:
 
 
 [Alignement par lot](https://youtu.be/yd5eS8ekvT8)
+
+.....
